@@ -20,6 +20,10 @@ Preprocessing images can only be done from the desktop application.
 
 Fix Problems
 
+Some problems (mostly just OCR errors) can be corrected directly from the search results page.  Click on the pencil icon in a row to make that row editable.
+
+![Editing a record in the search results](https://github.com/MCZbase/datashot_web/blob/master/docs_manual/screenshots/screenshot_index_search_results_edit_row.png?raw=true)
+
 You can find and delete image records for which you have deleted files.
 
 Manage Users
