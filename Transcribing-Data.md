@@ -1,0 +1,1 @@
+![Transcription form](https://github.com/MCZbase/datashot_web/blob/master/docs_manual/screenshots/screenshot_transcription_labeldata.png?raw=true)
