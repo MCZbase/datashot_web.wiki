@@ -12,7 +12,7 @@ On the main page enter criteria to locate records to work on.
 
 See: [[Transcribing Data]]
 
-See: [[Workflow States]]
+See also: [Workflow States](https://github.com/MCZbase/DataShot_DesktopApp/wiki/Workflow-States)
 
 ## Chief Editors
 
