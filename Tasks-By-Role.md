@@ -20,11 +20,17 @@ See: [[Transcribing Data]]
 
 See also: [Workflow States](https://github.com/MCZbase/DataShot_DesktopApp/wiki/Workflow-States)
 
-## Chief Editors
+## Editors/Chief Editors
 
 Preprocessing images can only be done from the desktop application.
 
-Fix Problems
+Depending on your role, you will see a number of buttons and links in the Management section.  
+
+![Management controls](https://github.com/MCZbase/datashot_web/blob/master/docs_manual/screenshots/Screenshot_managementlinks.png?raw=true)
+
+The most important of these are buttons, less important ones are links.  Most of these features are to help resolve problems.
+
+## Fix Problems
 
 Some problems (mostly just OCR errors) can be corrected directly from the search results page.  Click on the pencil icon in a row to make that row editable.
 
@@ -32,4 +38,6 @@ Some problems (mostly just OCR errors) can be corrected directly from the search
 
 You can find and delete image records for which you have deleted files.
 
-Manage Users
+## Manage Users
+
+Click Manage Users under Management Links.  This will bring you to a searchable/sortable list of users.  You can edit users from here, including assigning new passwords and changing roles.
